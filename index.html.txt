@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>𝓜𝓪_𝓽𝓮 FiveM Dev</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="hero">
+
+        <h1>𝓜𝓪_𝓽𝓮 FiveM Dev</h1>
+
+        <h2>Szia! 👋</h2>
+
+        <p class="welcome">
+            Üdv 𝓜𝓪_𝓽𝓮 oldalán!
+        </p>
+
+        <p class="description">
+            Ha szeretnél megbízhatóan scriptet venni / kapni,
+            akkor írj rám!
+        </p>
+
+        <div class="scroll">
+            <span>GÖRGESS LE</span>
+            <span class="arrow">↓</span>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+</main>
+<section class="services">
+
+    <p class="section-small">AMIVEL FOGLALKOZOM</p>
+
+    <h2>Mit tudok készíteni?</h2>
+
+    <p class="section-description">
+        Egyedi és megbízható FiveM rendszereket készítek
+        az elképzeléseid alapján.
+    </p>
+
+    <div class="service-container">
+
+        <div class="service-card">
+            <div class="icon">⚙️</div>
+            <h3>FiveM Scriptek</h3>
+            <p>
+                Egyedi FiveM scriptek készítése
+                különböző szerverekhez.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <div class="icon">🎨</div>
+            <h3>UI / NUI</h3>
+            <p>
+                Modern és egyedi felhasználói
+                felületek készítése.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <div class="icon">🛠️</div>
+            <h3>Egyedi rendszerek</h3>
+            <p>
+                Saját ötleteid alapján készített
+                egyedi rendszerek.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+<section class="contact">
+
+    <p class="section-small">KAPCSOLAT</p>
+
+    <h2>Elérhetőség</h2>
+
+    <p class="contact-description">
+        Ha szeretnél megbízhatóan scriptet venni / kapni,
+        akkor írj rám Discordon!
+    </p>
+
+    <div class="contact-card">
+
+        <div class="discord-icon">💬</div>
+
+        <h3>Discord</h3>
+
+        <p>mate098338</p>
+
+        <a href="https://discord.com/" target="_blank" class="contact-button">
+            Írj rám
+        </a>
+
+    </div>
+
+</section>
